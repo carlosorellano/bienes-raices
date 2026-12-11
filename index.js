@@ -5,7 +5,7 @@ const app = express()
 
 //definir puerto y arrancar el servidor 
 
-const port = 3000
+const port = 4000
 app.listen(port, () => {
     console.log(`Servidor funcionando en el puerto ${port}`)
 })
