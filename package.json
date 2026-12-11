@@ -9,8 +9,8 @@
   ],
   "license": "ISC",
   "author": "carlos orellano",
-  "type": "commonjs",
   "main": "index.js",
+  "type": "module",
   "scripts": {
     "start": "node index.js",
     "server": "nodemon index.js"

@@ -1,4 +1,5 @@
-const express = require('express')
+// const express = require('express')//common js
+import express from 'express' //es6 modules
 
 //crear la app
 const app = express()
