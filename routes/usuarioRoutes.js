@@ -1,16 +1,20 @@
 import express from 'express'
-import usuarioRoutes from './routes/usuarioRoutes.js'
 
 const router = express.Router()
 
 //routing 
 
-router.get('/', (req, res) => {
-    res.send('Hola mundo')
-})
+router.route('/')
+    .get((req, res) => {
+        res.json({
+            msg: 'Desde la ruta de usuarios tipo get'
+        })
+    })
 
-router.get('/nosotros', (req, res) => {
-    res.send('Sobre nosotros')
-})
+    .post((req, res) => {
+        res.json({
+            msg: 'Desde la ruta de nosotros tipo post'
+        })
+    })
 
 export default router

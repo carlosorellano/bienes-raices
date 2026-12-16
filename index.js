@@ -1,11 +1,12 @@
 // const express = require('express')//common js
 import express from 'express' //es6 modules
+import usuarioRoutes from './routes/usuarioRoutes.js'
 
 //crear la app
 const app = express()
 
 //routing
-
+app.use( '/' , usuarioRoutes)
 
 //definir puerto y arrancar el servidor 
 
