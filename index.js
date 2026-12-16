@@ -5,8 +5,12 @@ import usuarioRoutes from './routes/usuarioRoutes.js'
 //crear la app
 const app = express()
 
+//habilitar pug 
+app.set('view engine', 'pug')
+app.set('views', './views')
+
 //routing
-app.use( '/' , usuarioRoutes)
+app.use( '/auth' , usuarioRoutes)
 
 //definir puerto y arrancar el servidor 
 
